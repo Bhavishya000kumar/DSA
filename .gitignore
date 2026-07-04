@@ -1,0 +1,15 @@
+# VS Code
+.vscode/
+
+# Windows
+desktop.ini
+
+# Executable files
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Log files
+*.log
